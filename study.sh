@@ -24,6 +24,8 @@ Choose discipline:
 21. ACE (Associate Cloud Engineer)
 31. Browser USE
 32. Browser USE lab
+33. Playwright
+34. Playwright lab
 "
 
 if [ -z "$1" ]; then
@@ -111,6 +113,18 @@ case $choice in
         browser && git pull && code .
         rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://docs.browser-use.com/open-source/introduction $PWD.wiki/home.md &
+        ;;
+    33)
+        ## Playwright
+        playwright.wiki && git pull && code .
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://playwright.dev/python/docs/intro $PWD/home.md &
+        ;;
+    34)
+        ## Playwright LAB
+        playwright && git pull && code .
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://playwright.dev/python/docs/intro $PWD.wiki/home.md &
         ;;
     *)
         echo "Invalid choice. Please run the script again and select a valid option."

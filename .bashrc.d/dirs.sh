@@ -98,3 +98,5 @@ alias browser='cd /mnt/sdcard/github/browser' # переходим в папку
 alias browser='cd /mnt/sdcard/gitlab/aagent/browser' # переходим в папку browser
 alias browser.wiki='cd /mnt/sdcard/github/browser.wiki' # переходим в папку browser.wiki
 alias browser.wiki='cd /mnt/sdcard/gitlab/aagent/browser.wiki' # переходим в папку browser.wiki
+alias playwright='cd /mnt/sdcard/gitlab/aagent/playwright' # переходим в папку playwright
+alias playwright.wiki='cd /mnt/sdcard/gitlab/aagent/playwright.wiki' # переходим в папку playwright.wiki
