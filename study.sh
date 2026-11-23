@@ -26,6 +26,8 @@ Choose discipline:
 32. Browser USE lab
 33. Playwright
 34. Playwright lab
+35. Playwright
+36. Playwright lab
 "
 
 if [ -z "$1" ]; then
@@ -125,6 +127,18 @@ case $choice in
         playwright && git pull && code .
         rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://playwright.dev/python/docs/intro $PWD.wiki/home.md &
+        ;;
+    35)
+        ## UV
+        astral.wiki && git pull && code .
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://playwright.dev/python/docs/intro $PWD/home.md &
+        ;;
+    36)
+        ## UV LAB
+        astral && git pull && code .
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://docs.astral.sh/uv/ $PWD.wiki/home.md &
         ;;
     *)
         echo "Invalid choice. Please run the script again and select a valid option."
