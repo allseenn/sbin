@@ -1,5 +1,6 @@
 #!/usr/bin/env -S bash -i
 # set -euox pipefail
+. $(dirname $0)/.env
 ~/.bashrc.d/dirs.sh
 YANDEX_PROFILE=~/.config/yandex-browser-beta/Default/
 YANDEX_BIN=yandex-browser-beta
@@ -26,8 +27,10 @@ Choose discipline:
 32. Browser USE lab
 33. Playwright
 34. Playwright lab
-35. Playwright
-36. Playwright lab
+35. UV astral
+36. UV astral lab
+50. Introduction to Kubernetes (LFS158)
+51. Introduction to Kubernetes lab
 "
 
 if [ -z "$1" ]; then
@@ -132,13 +135,25 @@ case $choice in
         ## UV
         astral.wiki && git pull && code .
         rm -f $CHROME_PROFILE/Sessions/*
-        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://playwright.dev/python/docs/intro $PWD/home.md &
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://docs.astral.sh/uv/ $PWD/home.md &
         ;;
     36)
         ## UV LAB
         astral && git pull && code .
         rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://docs.astral.sh/uv/ $PWD.wiki/home.md &
+        ;;
+    50)
+        ## Introduction to Kubernetes (LFS158)
+        kubernetes.wiki && git pull && code .
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes $PWD/home.md &
+        ;;
+    51)
+        ## Introduction to Kubernetes lab
+        kubernetes && git pull && code .
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN --variations-override-country=us --lang=en-US --new-window https://trainingportal.linuxfoundation.org/learn/course/introduction-to-kubernetes $PWD.wiki/home.md &
         ;;
     *)
         echo "Invalid choice. Please run the script again and select a valid option."

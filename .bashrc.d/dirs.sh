@@ -61,3 +61,6 @@ alias webserial='cd /mnt/sdcard/github/webserial' # переходим в пап
 alias window='cd /mnt/sdcard/github/window' # переходим в папку video
 alias astral='cd /mnt/sdcard/gitlab/tiangalo/astral' # переходим в папку astral
 alias astral.wiki='cd /mnt/sdcard/gitlab/tiangalo/astral.wiki' # переходим в папку astral.wiki
+alias kubernetes='cd /mnt//gitlab/linuxfound/kubernetes' # переходим в папку kubernetes
+alias kubernetes='cd /mnt/sdcard/gitlab/linuxfound/kubernetes' # переходим в папку kubernetes
+alias kubernetes.wiki='cd /mnt/sdcard/gitlab/linuxfound/kubernetes.wiki' # переходим в папку kubernetes.wiki

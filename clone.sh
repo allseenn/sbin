@@ -1,15 +1,16 @@
-#!/bin/env bash
+#!/usr/bin/env bash
+# set -euox pipefail
+. $(dirname $0)/.env
 
-USER="allseenn"
 GROUP=""
 REPO=""
 PROVIDER="github"
-DISK=sdcard
+
 usage() {
-    echo "Usage: $0 -r REPO [-u USER] [-g GROUP] [-p PROVIDER]"
+echo "Usage: $0 -r REPO [-u GITHUB_USER] [-g GROUP] [-p PROVIDER]"
     echo ""
     echo "Options:"
-    echo "  -u USER       GitHub/GitLab username (default: allseenn)"
+    echo "  -u GITHUB_USER       GitHub/GitLab username"
     echo "  -g GROUP      GitLab group name (optional)"
     echo "  -r REPO       Repository name (required)"
     echo "  -p PROVIDER   Git provider: github or gitlab (default: github)"
@@ -19,7 +20,7 @@ usage() {
 while getopts ":u:g:r:p:h" opt; do
     case "$opt" in
         u)
-            USER="$OPTARG"
+            GITHUB_USER="$OPTARG"
             ;;
         g)
             GROUP="$OPTARG"
@@ -55,16 +56,16 @@ fi
 
 case "$PROVIDER" in
     github)
-        URL="https://github.com/${USER}/${REPO}.git"
-        TARGET_DIR="/mnt/$DISK/github/${REPO}"
+        URL="https://github.com/${GITHUB_USER}/${REPO}.git"
+        TARGET_DIR="/mnt/$BACKUP_DISK/github/${REPO}"
         ;;
     gitlab)
         if [[ -n "$GROUP" ]]; then
             URL="https://gitlab.com/${GROUP}/${REPO}.git"
-            TARGET_DIR="/mnt/$DISK/gitlab/${GROUP}/${REPO}"
+            TARGET_DIR="/mnt/$BACKUP_DISK/gitlab/${GROUP}/${REPO}"
         else
-            URL="https://gitlab.com/${USER}/${REPO}.git"
-            TARGET_DIR="/mnt/$DISK/gitlab/${REPO}"
+            URL="https://gitlab.com/${GITHUB_USER}/${REPO}.git"
+            TARGET_DIR="/mnt/$BACKUP_DISK/gitlab/${REPO}"
         fi
         ;;
     *)
