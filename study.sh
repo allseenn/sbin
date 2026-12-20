@@ -49,7 +49,7 @@ case $choice in
         xdg-open $CLOUD_DIR/Алгебра/07.pdf
         algebra && code .
         rm -f $YANDEX_PROFILE/Sessions/*
-        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://gemini.google.com $PWD.wiki/Home.md &
+        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://google.ai $PWD.wiki/Home.md &
         ;;
     3)
         xdg-open $CLOUD_DIR/Геометрия/07-09.pdf
@@ -59,7 +59,7 @@ case $choice in
         xdg-open $CLOUD_DIR/Геометрия/07-09.pdf
         geometry && code .
         rm -f $YANDEX_PROFILE/Sessions/*
-        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://gemini.google.com $PWD.wiki/Home.md &
+        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://google.ai $PWD.wiki/Home.md &
         ;;
     5)
         xdg-open $CLOUD_DIR/ТерВер/07-09_1.pdf
@@ -69,7 +69,7 @@ case $choice in
         xdg-open $CLOUD_DIR/ТерВер/07-09_1.pdf
         probability && code .
         rm -f $YANDEX_PROFILE/Sessions/*
-        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://gemini.google.com $PWD.wiki/Home.md &
+        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://google.ai $PWD.wiki/Home.md &
         ;;
     7)
         xdg-open $CLOUD_DIR/Физика/07.pdf
@@ -79,7 +79,7 @@ case $choice in
         xdg-open $CLOUD_DIR/Физика/07.pdf
         physics && code .
         rm -f $YANDEX_PROFILE/Sessions/*
-        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://gemini.google.com $PWD.wiki/Home.md &
+        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://google.ai $PWD.wiki/Home.md &
         ;;
     9)
         xdg-open $CLOUD_DIR/Биология/06.pdf
@@ -89,7 +89,7 @@ case $choice in
         xdg-open $CLOUD_DIR/Биология/06.pdf
         biology && code .
         rm -f $YANDEX_PROFILE/Sessions/*
-        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://gemini.google.com $PWD.wiki/Home.md &
+        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://google.ai $PWD.wiki/Home.md &
         ;;
     11)
         xdg-open $CLOUD_DIR/География/06.pdf
@@ -99,7 +99,7 @@ case $choice in
         xdg-open $CLOUD_DIR/География/06.pdf
         geography && code .
         rm -f $YANDEX_PROFILE/Sessions/*
-        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://gemini.google.com $PWD.wiki/Home.md &
+        $YANDEX_BIN --variations-override-country=us --lang=en-US --new-window https://google.ai $PWD.wiki/Home.md &
         ;;
     21)
         ## ACE (Associate Cloud Engineer)
