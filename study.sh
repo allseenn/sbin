@@ -48,7 +48,7 @@ case $choice in
     2)
         xdg-open $CLOUD_DIR/Алгебра/07.pdf
         algebra && code .
-        rm -f $YANDEX_PROFILE/Sessions/*
+        rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN https://gemini.google.com $PWD.wiki/Home.md &
         ;;
     3)
@@ -56,10 +56,9 @@ case $choice in
         geometry.wiki && code .
         ;;
     4)
-        xdg-open $CLOUD_DIR/Геометрия/07-09.pdf
         geometry && code .
-        rm -f $YANDEX_PROFILE/Sessions/*
-        $CHROME_BIN https://gemini.google.com $PWD.wiki/Home.md &
+        rm -f $CHROME_PROFILE/Sessions/*
+        $CHROME_BIN $PWD.wiki/Home.md $CLOUD_DIR/Геометрия/07-09.pdf&
         ;;
     5)
         xdg-open $CLOUD_DIR/ТерВер/07-09_1.pdf
@@ -68,7 +67,7 @@ case $choice in
     6)
         xdg-open $CLOUD_DIR/ТерВер/07-09_1.pdf
         probability && code .
-        rm -f $YANDEX_PROFILE/Sessions/*
+        rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN https://gemini.google.com $PWD.wiki/Home.md &
         ;;
     7)
@@ -78,7 +77,7 @@ case $choice in
     8)
         xdg-open $CLOUD_DIR/Физика/07.pdf
         physics && code .
-        rm -f $YANDEX_PROFILE/Sessions/*
+        rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN https://gemini.google.com $PWD.wiki/Home.md &
         ;;
     9)
@@ -88,7 +87,7 @@ case $choice in
     10)
         xdg-open $CLOUD_DIR/Биология/06.pdf
         biology && code .
-        rm -f $YANDEX_PROFILE/Sessions/*
+        rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN https://gemini.google.com $PWD.wiki/Home.md &
         ;;
     11)
@@ -98,7 +97,7 @@ case $choice in
     12)
         xdg-open $CLOUD_DIR/География/06.pdf
         geography && code .
-        rm -f $YANDEX_PROFILE/Sessions/*
+        rm -f $CHROME_PROFILE/Sessions/*
         $CHROME_BIN https://gemini.google.com $PWD.wiki/Home.md &
         ;;
     21)
