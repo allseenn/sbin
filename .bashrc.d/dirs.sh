@@ -64,3 +64,7 @@ alias astral.wiki='cd /mnt/sdcard/gitlab/tiangalo/astral.wiki' # переход�
 alias kubernetes='cd /mnt//gitlab/linuxfound/kubernetes' # переходим в папку kubernetes
 alias kubernetes='cd /mnt/sdcard/gitlab/linuxfound/kubernetes' # переходим в папку kubernetes
 alias kubernetes.wiki='cd /mnt/sdcard/gitlab/linuxfound/kubernetes.wiki' # переходим в папку kubernetes.wiki
+alias parachrome='cd /mnt/sdcard/gitlab/exte/parachrome' # переходим в папку parachrome
+alias parachrome='cd /mnt/sdcard/gitlab/exte/parachrome' # переходим в папку parachrome
+alias translya='cd /mnt/sdcard/gitlab/exte/translya' # переходим в папку translya
+alias webshare='cd /mnt/sdcard/gitlab/exte/webshare' # переходим в папку webshare
